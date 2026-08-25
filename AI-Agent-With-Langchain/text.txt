@@ -1,0 +1,9 @@
+uv run python -m ai_agent_with_langchain.main
+
+SYSTEM_PROMPT - sytem prompt is a configuration prompt that we define once and it automatically attached to our every prompt. it is used to tell llm how to behave and specify what are the responsibilities of llm.
+
+tools - tools are just functions that allow llm to retrieve the infromation from external world
+
+agent - agent is simply a software with an llm at its core with tools.
+
+langchain agent vs deep agent - these are the two framworks provided by langchain to create agents the difference between these are langchain agent is deeply customizable and provide fined grained control meanwhile deep agent framwork provide common pre defined capabilities best for when you have to use common capabilities with minimal configuration and code.
